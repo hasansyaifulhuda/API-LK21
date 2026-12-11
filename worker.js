@@ -6,6 +6,7 @@ const CONFIG = {
   allowedOrigins: [
     "http://localhost:3000",
     "https://firescrapi.my.id",
+    "https://shanz.web.id"
   ],
   // Kosongkan "" jika tidak pakai token tambahan
   bridgeToken: "",
